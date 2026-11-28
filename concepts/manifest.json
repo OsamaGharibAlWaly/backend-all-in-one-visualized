@@ -1,0 +1,1086 @@
+{
+  "core": [
+    {
+      "id": 1,
+      "part": "core",
+      "category": "APIs & Request Handling",
+      "title": "Pagination",
+      "description": "Splitting large datasets into smaller chunks (using offset/limit or cursor-based strategies) so responses stay fast and lightweight.",
+      "slug": "pagination",
+      "visual": "assets/visuals/core-001-pagination.png"
+    },
+    {
+      "id": 2,
+      "part": "core",
+      "category": "APIs & Request Handling",
+      "title": "Idempotency",
+      "description": "Ensuring that making the exact same request multiple times produces the same result as making it once (critical for preventing duplicate payments).",
+      "slug": "idempotency",
+      "visual": "assets/visuals/core-002-idempotency.png"
+    },
+    {
+      "id": 3,
+      "part": "core",
+      "category": "APIs & Request Handling",
+      "title": "Rate Limiting",
+      "description": "Restricting how many requests a client can make within a set timeframe to prevent abuse and server overload.",
+      "slug": "rate-limiting",
+      "visual": "assets/visuals/core-003-rate-limiting.png"
+    },
+    {
+      "id": 4,
+      "part": "core",
+      "category": "APIs & Request Handling",
+      "title": "Input Validation & Sanitization",
+      "description": "Checking incoming data for correct types and formats before processing to stop bad data and injection attacks.",
+      "slug": "input-validation-sanitization",
+      "visual": "assets/visuals/core-004-input-validation-sanitization.png"
+    },
+    {
+      "id": 5,
+      "part": "core",
+      "category": "APIs & Request Handling",
+      "title": "Middleware",
+      "description": "Functions that intercept requests and responses in a pipeline to handle cross-cutting tasks like logging, authentication checks, or request parsing.",
+      "slug": "middleware",
+      "visual": "assets/visuals/core-005-middleware.png"
+    },
+    {
+      "id": 6,
+      "part": "core",
+      "category": "APIs & Request Handling",
+      "title": "API Versioning",
+      "description": "Managing changes to API contracts (via URL paths like /v1/ or headers) without breaking older clients.",
+      "slug": "api-versioning",
+      "visual": "assets/visuals/core-006-api-versioning.png"
+    },
+    {
+      "id": 7,
+      "part": "core",
+      "category": "APIs & Request Handling",
+      "title": "HTTP Status Codes & Methods",
+      "description": "Using proper verbs (GET, POST, PUT, PATCH, DELETE) and status codes (200, 201, 400, 401, 404, 429, 500) to clearly communicate outcomes.",
+      "slug": "http-status-codes-methods",
+      "visual": "assets/visuals/core-007-http-status-codes-methods.png"
+    },
+    {
+      "id": 8,
+      "part": "core",
+      "category": "APIs & Request Handling",
+      "title": "Webhooks",
+      "description": "Event-driven HTTP callbacks where a server pushes data to another URL immediately when an event happens, avoiding constant polling.",
+      "slug": "webhooks",
+      "visual": "assets/visuals/core-008-webhooks.png"
+    },
+    {
+      "id": 9,
+      "part": "core",
+      "category": "Databases & Data Integrity",
+      "title": "Indexing",
+      "description": "Creating lookup data structures on database columns to dramatically speed up read queries at the cost of slightly slower writes.",
+      "slug": "indexing",
+      "visual": "assets/visuals/core-009-indexing.png"
+    },
+    {
+      "id": 10,
+      "part": "core",
+      "category": "Databases & Data Integrity",
+      "title": "Transactions & ACID",
+      "description": "Grouping multiple database operations into an all-or-nothing unit so data stays consistent even if an error occurs mid-process.",
+      "slug": "transactions-acid",
+      "visual": "assets/visuals/core-010-transactions-acid.png"
+    },
+    {
+      "id": 11,
+      "part": "core",
+      "category": "Databases & Data Integrity",
+      "title": "N+1 Query Problem",
+      "description": "A performance bottleneck where code executes one query to fetch a list of items, followed by N separate queries to fetch related data for each item.",
+      "slug": "n-1-query-problem",
+      "visual": "assets/visuals/core-011-n-1-query-problem.png"
+    },
+    {
+      "id": 12,
+      "part": "core",
+      "category": "Databases & Data Integrity",
+      "title": "Connection Pooling",
+      "description": "Reusing a cache of open database connections rather than opening and closing a new connection for every single request.",
+      "slug": "connection-pooling",
+      "visual": "assets/visuals/core-012-connection-pooling.png"
+    },
+    {
+      "id": 13,
+      "part": "core",
+      "category": "Databases & Data Integrity",
+      "title": "Normalization vs. Denormalization",
+      "description": "Balancing between reducing data duplication (normalization) and duplicating data intentionally to speed up reads (denormalization).",
+      "slug": "normalization-vs-denormalization",
+      "visual": "assets/visuals/core-013-normalization-vs-denormalization.png"
+    },
+    {
+      "id": 14,
+      "part": "core",
+      "category": "Databases & Data Integrity",
+      "title": "Database Migrations",
+      "description": "Version-controlled scripts used to safely evolve database schemas over time across different environments.",
+      "slug": "database-migrations",
+      "visual": "assets/visuals/core-014-database-migrations.png"
+    },
+    {
+      "id": 15,
+      "part": "core",
+      "category": "Databases & Data Integrity",
+      "title": "Soft Deletes",
+      "description": "Marking records as deleted (e.g., setting a deleted_at timestamp) instead of permanently removing rows from the database.",
+      "slug": "soft-deletes",
+      "visual": "assets/visuals/core-015-soft-deletes.png"
+    },
+    {
+      "id": 16,
+      "part": "core",
+      "category": "Performance & Asynchronous Processing",
+      "title": "Caching & TTL (Time-To-Live)",
+      "description": "Storing frequently accessed data in fast in-memory storage (like Redis) with an expiration timer to reduce database load.",
+      "slug": "caching-ttl-time-to-live",
+      "visual": "assets/visuals/core-016-caching-ttl-time-to-live.png"
+    },
+    {
+      "id": 17,
+      "part": "core",
+      "category": "Performance & Asynchronous Processing",
+      "title": "Message Queues & Background Jobs",
+      "description": "Offloading slow tasks (like sending emails or processing videos) to worker processes so the user gets an immediate response.",
+      "slug": "message-queues-background-jobs",
+      "visual": "assets/visuals/core-017-message-queues-background-jobs.png"
+    },
+    {
+      "id": 18,
+      "part": "core",
+      "category": "Performance & Asynchronous Processing",
+      "title": "WebSockets",
+      "description": "Keeping a persistent, two-way connection open between client and server for real-time updates like chat or live notifications.",
+      "slug": "websockets",
+      "visual": "assets/visuals/core-018-websockets.png"
+    },
+    {
+      "id": 19,
+      "part": "core",
+      "category": "Performance & Asynchronous Processing",
+      "title": "Concurrency & Locking",
+      "description": "Preventing race conditions when multiple requests try to modify the exact same data simultaneously (using optimistic or pessimistic locking).",
+      "slug": "concurrency-locking",
+      "visual": "assets/visuals/core-019-concurrency-locking.png"
+    },
+    {
+      "id": 20,
+      "part": "core",
+      "category": "Performance & Asynchronous Processing",
+      "title": "Serialization & Deserialization",
+      "description": "Converting complex in-memory objects into formats like JSON or Protocol Buffers for network transport, and back again.",
+      "slug": "serialization-deserialization",
+      "visual": "assets/visuals/core-020-serialization-deserialization.png"
+    },
+    {
+      "id": 21,
+      "part": "core",
+      "category": "Security & Access Control",
+      "title": "Authentication (AuthN)",
+      "description": "Verifying who a user is using credentials, sessions, JWTs (JSON Web Tokens), or OAuth.",
+      "slug": "authentication-authn",
+      "visual": "assets/visuals/core-021-authentication-authn.png"
+    },
+    {
+      "id": 22,
+      "part": "core",
+      "category": "Security & Access Control",
+      "title": "Authorization (AuthZ)",
+      "description": "Determining what an authenticated user is allowed to access or modify (e.g., Role-Based Access Control).",
+      "slug": "authorization-authz",
+      "visual": "assets/visuals/core-022-authorization-authz.png"
+    },
+    {
+      "id": 23,
+      "part": "core",
+      "category": "Security & Access Control",
+      "title": "CORS (Cross-Origin Resource Sharing)",
+      "description": "Browser security headers configured on the backend to control which external domains can call your API.",
+      "slug": "cors-cross-origin-resource-sharing",
+      "visual": "assets/visuals/core-023-cors-cross-origin-resource-sharing.png"
+    },
+    {
+      "id": 24,
+      "part": "core",
+      "category": "Security & Access Control",
+      "title": "Hashing vs. Encryption",
+      "description": "One-way scrambling for sensitive data like passwords (bcrypt/Argon2) versus two-way scrambling for data that must be read later.",
+      "slug": "hashing-vs-encryption",
+      "visual": "assets/visuals/core-024-hashing-vs-encryption.png"
+    },
+    {
+      "id": 25,
+      "part": "core",
+      "category": "Architecture & Reliability",
+      "title": "Load Balancing",
+      "description": "Distributing incoming network traffic evenly across multiple backend server instances to prevent any single server from becoming a bottleneck.",
+      "slug": "load-balancing",
+      "visual": "assets/visuals/core-025-load-balancing.png"
+    },
+    {
+      "id": 26,
+      "part": "core",
+      "category": "Architecture & Reliability",
+      "title": "Reverse Proxy",
+      "description": "A server (like Nginx) sitting in front of backend apps to handle SSL termination, compression, caching, and request routing.",
+      "slug": "reverse-proxy",
+      "visual": "assets/visuals/core-026-reverse-proxy.png"
+    },
+    {
+      "id": 27,
+      "part": "core",
+      "category": "Architecture & Reliability",
+      "title": "Retries with Exponential Backoff",
+      "description": "Automatically re-attempting failed network calls with progressively longer wait times to recover from temporary hiccups.",
+      "slug": "retries-with-exponential-backoff",
+      "visual": "assets/visuals/core-027-retries-with-exponential-backoff.png"
+    },
+    {
+      "id": 28,
+      "part": "core",
+      "category": "Architecture & Reliability",
+      "title": "Circuit Breakers",
+      "description": "Temporarily halting calls to a failing external service so your own backend does not hang or cascade into failure.",
+      "slug": "circuit-breakers",
+      "visual": "assets/visuals/core-028-circuit-breakers.png"
+    },
+    {
+      "id": 29,
+      "part": "core",
+      "category": "Architecture & Reliability",
+      "title": "Object/Blob Storage",
+      "description": "Offloading binary files (images, PDFs, videos) to dedicated storage services (like S3) instead of storing them in your database or local disk.",
+      "slug": "object-blob-storage",
+      "visual": "assets/visuals/core-029-object-blob-storage.png"
+    },
+    {
+      "id": 30,
+      "part": "core",
+      "category": "Architecture & Reliability",
+      "title": "Observability (Logs, Metrics, Traces)",
+      "description": "Tracking structured logs, system health metrics, and request traces across services to debug production issues quickly.",
+      "slug": "observability-logs-metrics-traces",
+      "visual": "assets/visuals/core-030-observability-logs-metrics-traces.png"
+    },
+    {
+      "id": 31,
+      "part": "core",
+      "category": "Advanced Data & Storage Patterns",
+      "title": "Database Sharding & Partitioning",
+      "description": "Splitting a massive database into smaller, faster, more manageable pieces across multiple tables (partitioning) or separate servers (sharding).",
+      "slug": "database-sharding-partitioning",
+      "visual": "assets/visuals/core-031-database-sharding-partitioning.png"
+    },
+    {
+      "id": 32,
+      "part": "core",
+      "category": "Advanced Data & Storage Patterns",
+      "title": "Read Replicas",
+      "description": "Creating read-only copies of a primary database so read queries can be distributed across multiple servers while writes go to the primary node.",
+      "slug": "read-replicas",
+      "visual": "assets/visuals/core-032-read-replicas.png"
+    },
+    {
+      "id": 33,
+      "part": "core",
+      "category": "Advanced Data & Storage Patterns",
+      "title": "CAP Theorem",
+      "description": "The principle stating a distributed data store can only guarantee two of three properties simultaneously: Consistency, Availability, and Partition Tolerance.",
+      "slug": "cap-theorem",
+      "visual": "assets/visuals/core-033-cap-theorem.png"
+    },
+    {
+      "id": 34,
+      "part": "core",
+      "category": "Advanced Data & Storage Patterns",
+      "title": "Eventual Consistency",
+      "description": "A consistency model where updates to distributed data will eventually propagate to all nodes, even if immediate reads briefly return stale data.",
+      "slug": "eventual-consistency",
+      "visual": "assets/visuals/core-034-eventual-consistency.png"
+    },
+    {
+      "id": 35,
+      "part": "core",
+      "category": "Advanced Data & Storage Patterns",
+      "title": "Full-Text Search & Search Engines",
+      "description": "Using specialized indexing engines (like Elasticsearch or Meilisearch) to perform fast, typo-tolerant text searches that standard SQL queries handle poorly.",
+      "slug": "full-text-search-search-engines",
+      "visual": "assets/visuals/core-035-full-text-search-search-engines.png"
+    },
+    {
+      "id": 36,
+      "part": "core",
+      "category": "Advanced Data & Storage Patterns",
+      "title": "Change Data Capture (CDC)",
+      "description": "Tracking and streaming row-level database changes (inserts, updates, deletes) in real time so other systems or caches stay synchronized.",
+      "slug": "change-data-capture-cdc",
+      "visual": "assets/visuals/core-036-change-data-capture-cdc.png"
+    },
+    {
+      "id": 37,
+      "part": "core",
+      "category": "Advanced Data & Storage Patterns",
+      "title": "Materialized Views",
+      "description": "Pre-computing and storing the result of a complex, slow database query as a physical table that refreshes periodically for instant reads.",
+      "slug": "materialized-views",
+      "visual": "assets/visuals/core-037-materialized-views.png"
+    },
+    {
+      "id": 38,
+      "part": "core",
+      "category": "Advanced Data & Storage Patterns",
+      "title": "Deadlocks",
+      "description": "A situation where two or more database transactions block each other indefinitely because each is waiting for the other to release a lock.",
+      "slug": "deadlocks",
+      "visual": "assets/visuals/core-038-deadlocks.png"
+    },
+    {
+      "id": 39,
+      "part": "core",
+      "category": "API Design & Communication Protocols",
+      "title": "GraphQL",
+      "description": "A query language for APIs that lets clients request the exact fields they need in a single request, avoiding over-fetching or under-fetching data.",
+      "slug": "graphql",
+      "visual": "assets/visuals/core-039-graphql.png"
+    },
+    {
+      "id": 40,
+      "part": "core",
+      "category": "API Design & Communication Protocols",
+      "title": "gRPC & Protocol Buffers",
+      "description": "A high-performance, binary communication framework often used between internal microservices for faster, strongly-typed data exchange than JSON.",
+      "slug": "grpc-protocol-buffers",
+      "visual": "assets/visuals/core-040-grpc-protocol-buffers.png"
+    },
+    {
+      "id": 41,
+      "part": "core",
+      "category": "API Design & Communication Protocols",
+      "title": "Server-Sent Events (SSE)",
+      "description": "A standard allowing a server to push real-time updates to a client over a single, one-way HTTP connection (ideal for live feeds or AI text streaming).",
+      "slug": "server-sent-events-sse",
+      "visual": "assets/visuals/core-041-server-sent-events-sse.png"
+    },
+    {
+      "id": 42,
+      "part": "core",
+      "category": "API Design & Communication Protocols",
+      "title": "Content Negotiation",
+      "description": "Serving different formats of the same resource (such as JSON, XML, CSV, or different languages) based on the client's HTTP Accept headers.",
+      "slug": "content-negotiation",
+      "visual": "assets/visuals/core-042-content-negotiation.png"
+    },
+    {
+      "id": 43,
+      "part": "core",
+      "category": "API Design & Communication Protocols",
+      "title": "Compression (Gzip & Brotli)",
+      "description": "Shrinking HTTP response payloads on the server before sending them over the network to reduce bandwidth usage and speed up load times.",
+      "slug": "compression-gzip-brotli",
+      "visual": "assets/visuals/core-043-compression-gzip-brotli.png"
+    },
+    {
+      "id": 44,
+      "part": "core",
+      "category": "API Design & Communication Protocols",
+      "title": "API Gateway",
+      "description": "A single entry point sitting in front of multiple backend services to handle routing, authentication, rate limiting, and request aggregation.",
+      "slug": "api-gateway",
+      "visual": "assets/visuals/core-044-api-gateway.png"
+    },
+    {
+      "id": 45,
+      "part": "core",
+      "category": "Distributed Systems & Messaging",
+      "title": "Pub/Sub (Publish-Subscribe)",
+      "description": "A messaging pattern where publishers broadcast events to a topic without knowing who is listening, and multiple subscribers react independently.",
+      "slug": "pub-sub-publish-subscribe",
+      "visual": "assets/visuals/core-045-pub-sub-publish-subscribe.png"
+    },
+    {
+      "id": 46,
+      "part": "core",
+      "category": "Distributed Systems & Messaging",
+      "title": "Dead Letter Queues (DLQ)",
+      "description": "A separate queue where failed background jobs or messages are sent after exhausting all retry attempts so engineers can inspect and reprocess them.",
+      "slug": "dead-letter-queues-dlq",
+      "visual": "assets/visuals/core-046-dead-letter-queues-dlq.png"
+    },
+    {
+      "id": 47,
+      "part": "core",
+      "category": "Distributed Systems & Messaging",
+      "title": "Distributed Tracing & Correlation IDs",
+      "description": "Attaching a unique request ID to an incoming call and passing it across every microservice and queue to trace a single user action end-to-end.",
+      "slug": "distributed-tracing-correlation-ids",
+      "visual": "assets/visuals/core-047-distributed-tracing-correlation-ids.png"
+    },
+    {
+      "id": 48,
+      "part": "core",
+      "category": "Distributed Systems & Messaging",
+      "title": "Event Sourcing",
+      "description": "Storing every state change as an immutable sequence of events (like a bank ledger) rather than only overwriting the current state in a database row.",
+      "slug": "event-sourcing",
+      "visual": "assets/visuals/core-048-event-sourcing.png"
+    },
+    {
+      "id": 49,
+      "part": "core",
+      "category": "Distributed Systems & Messaging",
+      "title": "CQRS (Command Query Responsibility Segregation)",
+      "description": "Separating the data models and logic used to update data (Commands) from those used to read data (Queries) to optimize each independently.",
+      "slug": "cqrs-command-query-responsibility-segregation",
+      "visual": "assets/visuals/core-049-cqrs-command-query-responsibility-segregation.png"
+    },
+    {
+      "id": 50,
+      "part": "core",
+      "category": "Distributed Systems & Messaging",
+      "title": "Saga Pattern",
+      "description": "Managing multi-step transactions across separate microservices using a sequence of local transactions and compensating undo actions if a step fails.",
+      "slug": "saga-pattern",
+      "visual": "assets/visuals/core-050-saga-pattern.png"
+    },
+    {
+      "id": 51,
+      "part": "core",
+      "category": "Security & Infrastructure Hardening",
+      "title": "Secrets Management",
+      "description": "Storing sensitive credentials (API keys, database passwords) securely in dedicated vaults or environment managers instead of hardcoding them in source code.",
+      "slug": "secrets-management",
+      "visual": "assets/visuals/core-051-secrets-management.png"
+    },
+    {
+      "id": 52,
+      "part": "core",
+      "category": "Security & Infrastructure Hardening",
+      "title": "CSRF (Cross-Site Request Forgery) Protection",
+      "description": "Verifying that state-changing requests originate from your trusted frontend rather than a malicious third-party site hijacking a user's active session.",
+      "slug": "csrf-cross-site-request-forgery-protection",
+      "visual": "assets/visuals/core-052-csrf-cross-site-request-forgery-protection.png"
+    },
+    {
+      "id": 53,
+      "part": "core",
+      "category": "Security & Infrastructure Hardening",
+      "title": "SQL & NoSQL Injection Prevention",
+      "description": "Using parameterized queries and prepared statements so user input is treated strictly as data rather than executable database commands.",
+      "slug": "sql-nosql-injection-prevention",
+      "visual": "assets/visuals/core-053-sql-nosql-injection-prevention.png"
+    },
+    {
+      "id": 54,
+      "part": "core",
+      "category": "Security & Infrastructure Hardening",
+      "title": "Mutual TLS (mTLS)",
+      "description": "A security method where both the client and server verify each other's cryptographic certificates before establishing a connection (common between microservices).",
+      "slug": "mutual-tls-mtls",
+      "visual": "assets/visuals/core-054-mutual-tls-mtls.png"
+    },
+    {
+      "id": 55,
+      "part": "core",
+      "category": "Security & Infrastructure Hardening",
+      "title": "Audit Logging",
+      "description": "Recording an immutable trail of who performed sensitive actions (such as role changes, deletions, or logins) and when they occurred for compliance and forensics.",
+      "slug": "audit-logging",
+      "visual": "assets/visuals/core-055-audit-logging.png"
+    },
+    {
+      "id": 56,
+      "part": "core",
+      "category": "Deployment, Scaling & Reliability",
+      "title": "Horizontal vs. Vertical Scaling",
+      "description": "Scaling up by adding more CPU/RAM to a single server (vertical) versus scaling out by running more server instances behind a load balancer (horizontal).",
+      "slug": "horizontal-vs-vertical-scaling",
+      "visual": "assets/visuals/core-056-horizontal-vs-vertical-scaling.png"
+    },
+    {
+      "id": 57,
+      "part": "core",
+      "category": "Deployment, Scaling & Reliability",
+      "title": "Stateless vs. Stateful Architecture",
+      "description": "Designing backend servers so they store no local session data in memory (stateless), allowing any server instance to handle any request seamlessly.",
+      "slug": "stateless-vs-stateful-architecture",
+      "visual": "assets/visuals/core-057-stateless-vs-stateful-architecture.png"
+    },
+    {
+      "id": 58,
+      "part": "core",
+      "category": "Deployment, Scaling & Reliability",
+      "title": "Health Checks (Liveness & Readiness)",
+      "description": "Dedicated endpoints (like /health) that orchestrators ping to verify whether a server is running and ready to accept live traffic.",
+      "slug": "health-checks-liveness-readiness",
+      "visual": "assets/visuals/core-058-health-checks-liveness-readiness.png"
+    },
+    {
+      "id": 59,
+      "part": "core",
+      "category": "Deployment, Scaling & Reliability",
+      "title": "Graceful Shutdown",
+      "description": "Ensuring a stopping server finishes processing active requests and closes database connections cleanly before terminating during a deployment or restart.",
+      "slug": "graceful-shutdown",
+      "visual": "assets/visuals/core-059-graceful-shutdown.png"
+    },
+    {
+      "id": 60,
+      "part": "core",
+      "category": "Deployment, Scaling & Reliability",
+      "title": "Feature Flags (Toggles)",
+      "description": "Controlling whether new backend features are active at runtime via configuration without redeploying code, enabling safe rollouts and instant rollbacks.",
+      "slug": "feature-flags-toggles",
+      "visual": "assets/visuals/core-060-feature-flags-toggles.png"
+    }
+  ],
+  "optimization": [
+    {
+      "id": 1,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Composite & Covering Indexes",
+      "description": "Creating multi-column indexes that contain all fields needed by a query so the database answers directly from the index without reading table rows.",
+      "slug": "composite-covering-indexes",
+      "visual": "assets/visuals/opt-001-composite-covering-indexes.png"
+    },
+    {
+      "id": 2,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Query Execution Plans (EXPLAIN ANALYZE)",
+      "description": "Inspecting how the database engine executes a query to spot expensive full table scans, inefficient joins, or unused indexes.",
+      "slug": "query-execution-plans-explain-analyze",
+      "visual": "assets/visuals/opt-002-query-execution-plans-explain-analyze.png"
+    },
+    {
+      "id": 3,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Cursor-Based (Keyset) Pagination",
+      "description": "Replacing slow OFFSET queries with indexed pointer comparisons (WHERE id < last_seen_id) so deep page loads stay fast regardless of dataset size.",
+      "slug": "cursor-based-keyset-pagination",
+      "visual": "assets/visuals/opt-003-cursor-based-keyset-pagination.png"
+    },
+    {
+      "id": 4,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Eager Loading vs. Lazy Loading",
+      "description": "Fetching related records upfront in a single join or IN query (eager) to eliminate repetitive N+1 database round-trips.",
+      "slug": "eager-loading-vs-lazy-loading",
+      "visual": "assets/visuals/opt-004-eager-loading-vs-lazy-loading.png"
+    },
+    {
+      "id": 5,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Selective Column Fetching (SELECT Specific Fields)",
+      "description": "Retrieving only the exact columns required instead of SELECT * to minimize disk I/O, memory allocation, and network transfer.",
+      "slug": "selective-column-fetching-select-specific-fields",
+      "visual": "assets/visuals/opt-005-selective-column-fetching-select-specific-fields.png"
+    },
+    {
+      "id": 6,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Batch Inserts & Bulk Updates",
+      "description": "Grouping hundreds of individual INSERT or UPDATE statements into a single multi-row query to cut transaction overhead and network round-trips.",
+      "slug": "batch-inserts-bulk-updates",
+      "visual": "assets/visuals/opt-006-batch-inserts-bulk-updates.png"
+    },
+    {
+      "id": 7,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Partial & Filtered Indexes",
+      "description": "Indexing only a relevant subset of rows (e.g., WHERE status = 'active') to keep index sizes small, fast, and memory-resident.",
+      "slug": "partial-filtered-indexes",
+      "visual": "assets/visuals/opt-007-partial-filtered-indexes.png"
+    },
+    {
+      "id": 8,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Query Result Caching",
+      "description": "Storing the output of expensive, deterministic SQL queries in memory so repeated identical queries skip database execution entirely.",
+      "slug": "query-result-caching",
+      "visual": "assets/visuals/opt-008-query-result-caching.png"
+    },
+    {
+      "id": 9,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Index-Only Scans",
+      "description": "Structuring queries and indexes so the database engine retrieves all requested values solely from index pages without touching heap storage.",
+      "slug": "index-only-scans",
+      "visual": "assets/visuals/opt-009-index-only-scans.png"
+    },
+    {
+      "id": 10,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Database Partition Pruning",
+      "description": "Splitting massive tables by date or region so queries automatically skip scanning irrelevant partitions.",
+      "slug": "database-partition-pruning",
+      "visual": "assets/visuals/opt-010-database-partition-pruning.png"
+    },
+    {
+      "id": 11,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Avoiding SELECT COUNT(*) on Huge Tables",
+      "description": "Using approximate row counts from database statistics or maintaining counter caches instead of scanning millions of rows for exact totals.",
+      "slug": "avoiding-select-count-on-huge-tables",
+      "visual": "assets/visuals/opt-011-avoiding-select-count-on-huge-tables.png"
+    },
+    {
+      "id": 12,
+      "part": "optimization",
+      "category": "Database Query & Schema Optimization",
+      "title": "Denormalization for Read-Heavy Paths",
+      "description": "Pre-joining or duplicating frequently read fields onto a single table to eliminate costly multi-table JOIN operations on hot endpoints.",
+      "slug": "denormalization-for-read-heavy-paths",
+      "visual": "assets/visuals/opt-012-denormalization-for-read-heavy-paths.png"
+    },
+    {
+      "id": 13,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "Cache-Aside (Lazy Loading Cache)",
+      "description": "Checking the cache first on a read; on a cache miss, querying the database, returning the result, and populating the cache for next time.",
+      "slug": "cache-aside-lazy-loading-cache",
+      "visual": "assets/visuals/opt-013-cache-aside-lazy-loading-cache.png"
+    },
+    {
+      "id": 14,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "Write-Through & Write-Behind Caching",
+      "description": "Updating the cache synchronously with the database (write-through) or asynchronously in batches (write-behind) to keep hot data fresh.",
+      "slug": "write-through-write-behind-caching",
+      "visual": "assets/visuals/opt-014-write-through-write-behind-caching.png"
+    },
+    {
+      "id": 15,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "Cache Stampede Prevention (Request Coalescing / Singleflight)",
+      "description": "Ensuring that when a popular cache key expires, only one request recomputes the value while concurrent requests wait for that single result.",
+      "slug": "cache-stampede-prevention-request-coalescing-singlef",
+      "visual": "assets/visuals/opt-015-cache-stampede-prevention-request-coalescing-singlef.png"
+    },
+    {
+      "id": 16,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "Cache Eviction Policies (LRU, LFU, ARC)",
+      "description": "Configuring memory limits using Least Recently Used (LRU) or Least Frequently Used (LFU) algorithms so hot data stays cached while stale data drops.",
+      "slug": "cache-eviction-policies-lru-lfu-arc",
+      "visual": "assets/visuals/opt-016-cache-eviction-policies-lru-lfu-arc.png"
+    },
+    {
+      "id": 17,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "Multi-Tier Caching (L1 Local + L2 Distributed)",
+      "description": "Combining ultra-fast in-process memory (L1) for zero-network lookups with a shared Redis cluster (L2) for cross-instance consistency.",
+      "slug": "multi-tier-caching-l1-local-l2-distributed",
+      "visual": "assets/visuals/opt-017-multi-tier-caching-l1-local-l2-distributed.png"
+    },
+    {
+      "id": 18,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "Negative Caching (Caching Empty Results)",
+      "description": "Temporarily caching \"not found\" (404) responses so repeated requests for non-existent IDs do not hammer the database.",
+      "slug": "negative-caching-caching-empty-results",
+      "visual": "assets/visuals/opt-018-negative-caching-caching-empty-results.png"
+    },
+    {
+      "id": 19,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "Cache Warming (Pre-population)",
+      "description": "Proactively loading high-traffic data into the cache right after deployments or restarts to prevent initial latency spikes.",
+      "slug": "cache-warming-pre-population",
+      "visual": "assets/visuals/opt-019-cache-warming-pre-population.png"
+    },
+    {
+      "id": 20,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "Bloom Filters",
+      "description": "Using a compact probabilistic data structure in memory to instantly rule out keys that definitely do not exist before querying disk or databases.",
+      "slug": "bloom-filters",
+      "visual": "assets/visuals/opt-020-bloom-filters.png"
+    },
+    {
+      "id": 21,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "CDN Edge Caching & Cache-Control Headers",
+      "description": "Offloading cacheable API responses and static assets to geographically distributed edge servers using max-age, s-maxage, and stale-while-revalidate.",
+      "slug": "cdn-edge-caching-cache-control-headers",
+      "visual": "assets/visuals/opt-021-cdn-edge-caching-cache-control-headers.png"
+    },
+    {
+      "id": 22,
+      "part": "optimization",
+      "category": "Caching Strategies & Memory Management",
+      "title": "Stale-While-Revalidate (SWR)",
+      "description": "Serving slightly expired cached data immediately for instant speed while refreshing the cache asynchronously in the background.",
+      "slug": "stale-while-revalidate-swr",
+      "visual": "assets/visuals/opt-022-stale-while-revalidate-swr.png"
+    },
+    {
+      "id": 23,
+      "part": "optimization",
+      "category": "Network, Payload & API Optimization",
+      "title": "HTTP/2 & HTTP/3 Multiplexing",
+      "description": "Sending multiple API requests and responses concurrently over a single connection to eliminate head-of-line blocking and TCP handshake delays.",
+      "slug": "http-2-http-3-multiplexing",
+      "visual": "assets/visuals/opt-023-http-2-http-3-multiplexing.png"
+    },
+    {
+      "id": 24,
+      "part": "optimization",
+      "category": "Network, Payload & API Optimization",
+      "title": "Keep-Alive & Persistent Connections",
+      "description": "Reusing open TCP and TLS connections across multiple HTTP requests instead of paying connection setup latency on every call.",
+      "slug": "keep-alive-persistent-connections",
+      "visual": "assets/visuals/opt-024-keep-alive-persistent-connections.png"
+    },
+    {
+      "id": 25,
+      "part": "optimization",
+      "category": "Network, Payload & API Optimization",
+      "title": "Response Compression (Brotli & Gzip)",
+      "description": "Compressing text-based payloads (JSON, HTML, XML) on the fly to shrink payload sizes by 70\u201385% over the wire.",
+      "slug": "response-compression-brotli-gzip",
+      "visual": "assets/visuals/opt-025-response-compression-brotli-gzip.png"
+    },
+    {
+      "id": 26,
+      "part": "optimization",
+      "category": "Network, Payload & API Optimization",
+      "title": "Binary Serialization (Protobuf, MessagePack, Avro)",
+      "description": "Replacing verbose text formats like JSON with compact binary formats for faster parsing and smaller network packets between services.",
+      "slug": "binary-serialization-protobuf-messagepack-avro",
+      "visual": "assets/visuals/opt-026-binary-serialization-protobuf-messagepack-avro.png"
+    },
+    {
+      "id": 27,
+      "part": "optimization",
+      "category": "Network, Payload & API Optimization",
+      "title": "Conditional Requests (ETags & Last-Modified)",
+      "description": "Returning an empty 304 Not Modified status when client-cached data hasn't changed, saving bandwidth and serialization work.",
+      "slug": "conditional-requests-etags-last-modified",
+      "visual": "assets/visuals/opt-027-conditional-requests-etags-last-modified.png"
+    },
+    {
+      "id": 28,
+      "part": "optimization",
+      "category": "Network, Payload & API Optimization",
+      "title": "Field Filtering & Sparse Fieldsets",
+      "description": "Allowing API consumers to specify which JSON fields they want returned (e.g., ?fields=id,name) to trim payload size.",
+      "slug": "field-filtering-sparse-fieldsets",
+      "visual": "assets/visuals/opt-028-field-filtering-sparse-fieldsets.png"
+    },
+    {
+      "id": 29,
+      "part": "optimization",
+      "category": "Network, Payload & API Optimization",
+      "title": "Request Coalescing & DataLoader Pattern",
+      "description": "Batching multiple individual resource lookups triggered within the same event loop tick into a single backend query.",
+      "slug": "request-coalescing-dataloader-pattern",
+      "visual": "assets/visuals/opt-029-request-coalescing-dataloader-pattern.png"
+    },
+    {
+      "id": 30,
+      "part": "optimization",
+      "category": "Network, Payload & API Optimization",
+      "title": "Response Streaming (Chunked Transfer)",
+      "description": "Streaming large datasets or AI-generated responses piece-by-piece as they are ready rather than buffering the entire payload in memory first.",
+      "slug": "response-streaming-chunked-transfer",
+      "visual": "assets/visuals/opt-030-response-streaming-chunked-transfer.png"
+    },
+    {
+      "id": 31,
+      "part": "optimization",
+      "category": "Network, Payload & API Optimization",
+      "title": "Edge Termination & Geo-Routing",
+      "description": "Terminating TLS connections and routing requests to the nearest regional data center to minimize physical network round-trip latency.",
+      "slug": "edge-termination-geo-routing",
+      "visual": "assets/visuals/opt-031-edge-termination-geo-routing.png"
+    },
+    {
+      "id": 32,
+      "part": "optimization",
+      "category": "Concurrency, Threading & Runtime Efficiency",
+      "title": "Non-Blocking I/O & Event Loops",
+      "description": "Handling thousands of concurrent network and disk operations on a small number of threads without blocking execution while waiting for I/O.",
+      "slug": "non-blocking-i-o-event-loops",
+      "visual": "assets/visuals/opt-032-non-blocking-i-o-event-loops.png"
+    },
+    {
+      "id": 33,
+      "part": "optimization",
+      "category": "Concurrency, Threading & Runtime Efficiency",
+      "title": "Worker Pools & Thread Pool Tuning",
+      "description": "Sizing thread or worker pools accurately to match CPU cores and I/O wait times, avoiding excessive context-switching overhead.",
+      "slug": "worker-pools-thread-pool-tuning",
+      "visual": "assets/visuals/opt-033-worker-pools-thread-pool-tuning.png"
+    },
+    {
+      "id": 34,
+      "part": "optimization",
+      "category": "Concurrency, Threading & Runtime Efficiency",
+      "title": "Database & HTTP Connection Pooling",
+      "description": "Maintaining a pre-warmed pool of reusable TCP connections to databases and external APIs to avoid costly handshake and authentication overhead.",
+      "slug": "database-http-connection-pooling",
+      "visual": "assets/visuals/opt-034-database-http-connection-pooling.png"
+    },
+    {
+      "id": 35,
+      "part": "optimization",
+      "category": "Concurrency, Threading & Runtime Efficiency",
+      "title": "Asynchronous Parallel Execution (Promise.all / gather)",
+      "description": "Executing independent I/O calls (such as fetching user profile, permissions, and settings) concurrently rather than sequentially.",
+      "slug": "asynchronous-parallel-execution-promise-all-gather",
+      "visual": "assets/visuals/opt-035-asynchronous-parallel-execution-promise-all-gather.png"
+    },
+    {
+      "id": 36,
+      "part": "optimization",
+      "category": "Concurrency, Threading & Runtime Efficiency",
+      "title": "Zero-Copy I/O (sendfile / Memory-Mapped Files)",
+      "description": "Transferring files directly from disk buffers to network sockets at the OS kernel level without copying data into application user-space memory.",
+      "slug": "zero-copy-i-o-sendfile-memory-mapped-files",
+      "visual": "assets/visuals/opt-036-zero-copy-i-o-sendfile-memory-mapped-files.png"
+    },
+    {
+      "id": 37,
+      "part": "optimization",
+      "category": "Concurrency, Threading & Runtime Efficiency",
+      "title": "Object Pooling & Memory Reuse",
+      "description": "Reusing expensive, short-lived objects or byte buffers in high-throughput paths to reduce heap allocations and garbage collection pauses.",
+      "slug": "object-pooling-memory-reuse",
+      "visual": "assets/visuals/opt-037-object-pooling-memory-reuse.png"
+    },
+    {
+      "id": 38,
+      "part": "optimization",
+      "category": "Concurrency, Threading & Runtime Efficiency",
+      "title": "Garbage Collection (GC) Tuning",
+      "description": "Adjusting runtime heap sizes and GC algorithms to minimize stop-the-world pauses that cause sudden tail-latency spikes.",
+      "slug": "garbage-collection-gc-tuning",
+      "visual": "assets/visuals/opt-038-garbage-collection-gc-tuning.png"
+    },
+    {
+      "id": 39,
+      "part": "optimization",
+      "category": "Concurrency, Threading & Runtime Efficiency",
+      "title": "Lock-Free Data Structures & Atomic Operations",
+      "description": "Using atomic counters and lock-free queues instead of heavy mutex locks to prevent thread contention under high concurrency.",
+      "slug": "lock-free-data-structures-atomic-operations",
+      "visual": "assets/visuals/opt-039-lock-free-data-structures-atomic-operations.png"
+    },
+    {
+      "id": 40,
+      "part": "optimization",
+      "category": "Concurrency, Threading & Runtime Efficiency",
+      "title": "Read-Write Locks (RWLock)",
+      "description": "Allowing multiple threads to read shared in-memory state simultaneously while only locking exclusively during rare write operations.",
+      "slug": "read-write-locks-rwlock",
+      "visual": "assets/visuals/opt-040-read-write-locks-rwlock.png"
+    },
+    {
+      "id": 41,
+      "part": "optimization",
+      "category": "Asynchronous Processing & Workload Shedding",
+      "title": "Background Job Offloading",
+      "description": "Moving non-critical work (emails, analytics, image resizing, webhooks) out of the request-response cycle into async background workers.",
+      "slug": "background-job-offloading",
+      "visual": "assets/visuals/opt-041-background-job-offloading.png"
+    },
+    {
+      "id": 42,
+      "part": "optimization",
+      "category": "Asynchronous Processing & Workload Shedding",
+      "title": "Message Batching & Consumer Prefetching",
+      "description": "Having queue workers pull and process messages in configurable batches rather than acknowledging one message per network round-trip.",
+      "slug": "message-batching-consumer-prefetching",
+      "visual": "assets/visuals/opt-042-message-batching-consumer-prefetching.png"
+    },
+    {
+      "id": 43,
+      "part": "optimization",
+      "category": "Asynchronous Processing & Workload Shedding",
+      "title": "Debouncing & Throttling Writes",
+      "description": "Coalescing rapid, repetitive updates (like \"user is typing\" or view counters) in memory before flushing a single aggregated write to the database.",
+      "slug": "debouncing-throttling-writes",
+      "visual": "assets/visuals/opt-043-debouncing-throttling-writes.png"
+    },
+    {
+      "id": 44,
+      "part": "optimization",
+      "category": "Asynchronous Processing & Workload Shedding",
+      "title": "Backpressure Handling",
+      "description": "Signaling upstream producers to slow down or buffer requests when downstream workers or databases reach capacity, preventing out-of-memory crashes.",
+      "slug": "backpressure-handling",
+      "visual": "assets/visuals/opt-044-backpressure-handling.png"
+    },
+    {
+      "id": 45,
+      "part": "optimization",
+      "category": "Asynchronous Processing & Workload Shedding",
+      "title": "Load Shedding & Priority Queues",
+      "description": "Dropping low-priority requests (like analytics or non-essential background syncs) during traffic surges so critical endpoints stay fast.",
+      "slug": "load-shedding-priority-queues",
+      "visual": "assets/visuals/opt-045-load-shedding-priority-queues.png"
+    },
+    {
+      "id": 46,
+      "part": "optimization",
+      "category": "Asynchronous Processing & Workload Shedding",
+      "title": "Pre-Computation & Materialized Views",
+      "description": "Calculating expensive aggregations, leaderboards, or reports ahead of time on a schedule rather than computing them live on user requests.",
+      "slug": "pre-computation-materialized-views",
+      "visual": "assets/visuals/opt-046-pre-computation-materialized-views.png"
+    },
+    {
+      "id": 47,
+      "part": "optimization",
+      "category": "Asynchronous Processing & Workload Shedding",
+      "title": "CQRS Read-Model Optimization",
+      "description": "Maintaining a dedicated, denormalized read database tailored strictly for fast UI queries separate from the normalized write database.",
+      "slug": "cqrs-read-model-optimization",
+      "visual": "assets/visuals/opt-047-cqrs-read-model-optimization.png"
+    },
+    {
+      "id": 48,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Read Replicas & Read/Write Splitting",
+      "description": "Routing heavy SELECT traffic across multiple read replicas while reserving the primary database node exclusively for writes.",
+      "slug": "read-replicas-read-write-splitting",
+      "visual": "assets/visuals/opt-048-read-replicas-read-write-splitting.png"
+    },
+    {
+      "id": 49,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Horizontal Sharding & Consistent Hashing",
+      "description": "Distributing data across multiple independent database nodes using consistent hashing so each node handles a fraction of storage and IOPS.",
+      "slug": "horizontal-sharding-consistent-hashing",
+      "visual": "assets/visuals/opt-049-horizontal-sharding-consistent-hashing.png"
+    },
+    {
+      "id": 50,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Hot-Key / Hot-Partition Mitigation",
+      "description": "Adding random key suffixes (salting) or local caching to viral keys so traffic doesn't overwhelm a single Redis shard or database partition.",
+      "slug": "hot-key-hot-partition-mitigation",
+      "visual": "assets/visuals/opt-050-hot-key-hot-partition-mitigation.png"
+    },
+    {
+      "id": 51,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Connection Multiplexers (PgBouncer / ProxySQL)",
+      "description": "Placing a lightweight proxy in front of the database to pool thousands of application connections into a small number of active database processes.",
+      "slug": "connection-multiplexers-pgbouncer-proxysql",
+      "visual": "assets/visuals/opt-051-connection-multiplexers-pgbouncer-proxysql.png"
+    },
+    {
+      "id": 52,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Write-Ahead Log (WAL) & Disk I/O Tuning",
+      "description": "Optimizing commit intervals, batching disk flushes, and separating WAL storage onto fast NVMe drives to accelerate write-heavy workloads.",
+      "slug": "write-ahead-log-wal-disk-i-o-tuning",
+      "visual": "assets/visuals/opt-052-write-ahead-log-wal-disk-i-o-tuning.png"
+    },
+    {
+      "id": 53,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Cold vs. Hot Data Tiering (Archiving)",
+      "description": "Moving old, rarely accessed rows (such as logs or historical orders) to cheaper cold storage so active tables stay small and fast.",
+      "slug": "cold-vs-hot-data-tiering-archiving",
+      "visual": "assets/visuals/opt-053-cold-vs-hot-data-tiering-archiving.png"
+    },
+    {
+      "id": 54,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Time-Series & Columnar Storage",
+      "description": "Using specialized engines (like TimescaleDB or ClickHouse) for analytics and metrics to compress columns and scan billions of rows in milliseconds.",
+      "slug": "time-series-columnar-storage",
+      "visual": "assets/visuals/opt-054-time-series-columnar-storage.png"
+    },
+    {
+      "id": 55,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Tail Latency Optimization (P95 / P99 Focus)",
+      "description": "Measuring and optimizing the slowest 1\u20135% of requests rather than averages, since slow outliers degrade overall user experience.",
+      "slug": "tail-latency-optimization-p95-p99-focus",
+      "visual": "assets/visuals/opt-055-tail-latency-optimization-p95-p99-focus.png"
+    },
+    {
+      "id": 56,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Hedged Requests (Speculative Execution)",
+      "description": "Sending a duplicate request to a backup replica if the primary node hasn't responded within the expected P95 latency threshold.",
+      "slug": "hedged-requests-speculative-execution",
+      "visual": "assets/visuals/opt-056-hedged-requests-speculative-execution.png"
+    },
+    {
+      "id": 57,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "CPU & Memory Profiling (Flamegraphs)",
+      "description": "Capturing production CPU flamegraphs and heap snapshots to pinpoint exact functions consuming excessive compute cycles or leaking memory.",
+      "slug": "cpu-memory-profiling-flamegraphs",
+      "visual": "assets/visuals/opt-057-cpu-memory-profiling-flamegraphs.png"
+    },
+    {
+      "id": 58,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Slow Query Logging & APM Tracing",
+      "description": "Automatically capturing queries exceeding a millisecond threshold alongside distributed traces to identify exact bottleneck spans.",
+      "slug": "slow-query-logging-apm-tracing",
+      "visual": "assets/visuals/opt-058-slow-query-logging-apm-tracing.png"
+    },
+    {
+      "id": 59,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Micro-Batching & Stream Aggregation",
+      "description": "Processing high-velocity incoming events in tiny time windows (e.g., every 100ms) to balance near-real-time speed with high throughput.",
+      "slug": "micro-batching-stream-aggregation",
+      "visual": "assets/visuals/opt-059-micro-batching-stream-aggregation.png"
+    },
+    {
+      "id": 60,
+      "part": "optimization",
+      "category": "Distributed Scaling, Storage & Profiling",
+      "title": "Rate Limiting & Token Bucket Shaping",
+      "description": "Smoothing bursty client traffic with token bucket algorithms so downstream services receive a steady, predictable request rate.",
+      "slug": "rate-limiting-token-bucket-shaping",
+      "visual": "assets/visuals/opt-060-rate-limiting-token-bucket-shaping.png"
+    }
+  ]
+}
